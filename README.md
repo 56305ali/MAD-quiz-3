@@ -1,16 +1,27 @@
-# quiz_3
+MAD Quiz 3 — Flutter Flashcard App
+Overview
 
-A new Flutter project.
+This is a mini Flutter project developed as part of the Mobile Application Development (MAD) course — Quiz 3 task.
+The app demonstrates the use of scrolling, animation, and basic state management in Flutter through a simple flashcard-based quiz interface.
 
-## Getting Started
+ Features
+✅ View a scrollable list of flashcards (each with a question)
+✅ Tap to reveal the answer (flip-like effect)
+✅ Swipe a card to mark it as “Learned” (using Dismissible)
+✅ Pull-to-refresh to shuffle or get a new quiz set
+✅ Collapsing header (SliverAppBar) showing progress (e.g. “3 of 10 learned”)
+✅ Add new questions dynamically using AnimatedList
+✅ Smooth animations and proper UI state management
 
-This project is a starting point for a Flutter application.
+Technologies Used
+.Flutter (Dart SDK)
+.Material Design UI
+.Stateful Widgets
+.AnimatedList & Dismissible
+.SliverAppBar & CustomScrollView
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Author
+Ehtisham Hussain
+Riphah International University, Islamabad
+Mobile Application Development – Quiz 3 Project
